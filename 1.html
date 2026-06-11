@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея</title>
+    <link rel="stylesheet" href="2.css">
+</head>
+<body class="light-theme">
+    <button id="themeToggle" class="sun-button">☀️</button>
+
+    <div class="search-bar">
+        <input type="text" placeholder="Название картины">
+        <button>Найти</button>
+    </div>
+
+    <div class="sort-bar">
+        <button class="sort-btn" data-sort="name-asc">А → Я</button>
+        <button class="sort-btn" data-sort="name-desc">Я → А</button>
+        <button class="sort-btn" data-sort="year-asc">Старые → Новые</button>
+        <button class="sort-btn" data-sort="year-desc">Новые → Старые</button>
+        <button class="sort-reset">Сброс</button>
+    </div>
+
+    <div class="gallery">
+        <div class="card">
+            <img src="картина1.png" alt="CASCATE DI TIVOLI">
+            <div class="card-info">
+                <p>CASCATE DI TIVOLI</p>
+                <p>1781</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="картиан2.png" alt="PORTRAIT OF VINCENT VAN GOGH">
+            <div class="card-info">
+                <p>PORTRAIT OF VINCENT VAN GOGH</p>
+                <p>1886</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="картина3.png" alt="UNEQUAL MARRIAGE">
+            <div class="card-info">
+                <p>UNEQUAL MARRIAGE</p>
+                <p>1862</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="картина4.jpg" alt="THE HAPPY VIOLINIST">
+            <div class="card-info">
+                <p>THE HAPPY VIOLINIST</p>
+                <p>1624</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="картина5.jpg" alt="THE ARCADIAN">
+            <div class="card-info">
+                <p>THE ARCADIAN</p>
+                <p>1834</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="картина6.jpg" alt="GOLFO DI NAPOLI">
+            <div class="card-info">
+                <p>GOLFO DI NAPOLI</p>
+                <p>1845</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="pagination">
+        <button>&lt;</button>
+        <button>1</button>
+        <button>2</button>
+        <button>3</button>
+        <button>...</button>
+        <button>9</button>
+        <button>&gt;</button>
+    </div>
+
+    <script src="3.js"></script>
+</body>
+</html>
